@@ -4,16 +4,16 @@ Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git h
 
 Judgments of Ghana's courts (Supreme Court, Court of Appeal, High Court, Circuit and District Courts) as published by GhaLII, the Ghana Legal Information Institute, read from the public copies Common Crawl keeps of GhaLII's pages; and decisions concerning Ghana of the ECOWAS Court of Justice, the African Court and the African Commission on Human and Peoples' Rights. One file and one commit per decision, in the order the decisions were given, each commit dated the day of decision and credited to the court. Protected matters (minors, family, sexual offences, health, asylum) are left out. Layout: `<court>/<year>/<number-and-parties>.md`, each with YAML front matter (court, date, number, url, source).
 
-Currently: 86 decisions from 1988-10-26 to 2025-06-17 (1.2% of an estimated 7,255 published decisions: 7,222 judgments of the Supreme Court, Court of Appeal, High Court, Circuit and District Courts by GhaLII's own numbering (per court and year the highest judgment number seen in archived GhaLII addresses, at least GhaLII's listed Supreme Court and Accra Court of Appeal totals) and 33 decisions of the ECOWAS Court, the African Court and the African Commission concerning Ghana); 17 held back (protected, scanned without a text layer, or without a day date).
+Currently: 102 decisions from 1988-10-26 to 2025-06-17 (1.4% of an estimated 7,255 published decisions: 7,222 judgments of the Supreme Court, Court of Appeal, High Court, Circuit and District Courts by GhaLII's own numbering (per court and year the highest judgment number seen in archived GhaLII addresses, at least GhaLII's listed Supreme Court and Accra Court of Appeal totals) and 33 decisions of the ECOWAS Court, the African Court and the African Commission concerning Ghana); 19 held back (protected, scanned without a text layer, or without a day date).
 
 Ghana's own courts publish their judgments on the Judicial Service's e-Judgment portal, which needs a login, and on GhaLII, which sits behind a browser challenge. Neither site is crawled: the Ghanaian judgments here are the GhaLII pages that Common Crawl (an open web archive) captured, so only part of GhaLII is covered.
 
 | Court | Decisions here |
 |---|---:|
 | Supreme Court of Ghana | 2 |
-| High Court of Ghana | 32 |
+| High Court of Ghana | 38 |
 | Circuit Court of Ghana | 13 |
-| District Court of Ghana | 15 |
+| District Court of Ghana | 25 |
 | Community Court of Justice, ECOWAS | 8 |
 | African Court on Human and Peoples' Rights | 10 |
 | African Commission on Human and Peoples' Rights | 6 |
